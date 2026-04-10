@@ -1406,3 +1406,22 @@ userRouter.get('/feed',verifyToken,async(req,res)=>{
 })
 
 
+
+
+
+
+
+#                    4. Sending emails using Amazon SES service
+
+
+- signup in aws. before SES service we need to create "user" in set perminsions
+- user option present in "IAM" 
+     - click on users after click "create user"
+        1. give name  [next]
+        2. select "attach policies directly"
+            - after search for pemisions "amazonsesfullaccess" select this move to [next]
+        3. create user
+
+- amazon ses console and go to identity after create identity with   
+
+
