@@ -1,8 +1,9 @@
-const mongoose=require('mongoose')
+const mongoose=require('mongoose');
+require("dotenv").config({ override: true })
 
 const dbConnect=async()=>{
     await mongoose.connect(
-        "mongodb://localhost:27017/developerAdda"
+        process.env.MONGO_URI
     )
 }
 

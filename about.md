@@ -959,7 +959,7 @@ app.post('/login',async(req,res)=>{
 
 
 
-##                    11. Diving into the Api's and express Router 
+#                   11. Diving into the Api's and express Router 
 
 
 ## Explore tinder Api's
@@ -1135,7 +1135,7 @@ profileRouter.patch('/profile/password',async(req,res)=>{
 }
 
 
-#                11. Logical DB Query and compound indexes
+#                12. Logical DB Query and compound indexes
 
 ## create connection request schema 
 
@@ -1231,7 +1231,7 @@ connectionRouter.post('/request/send/:status/:toUserId',verifyToken,
 
 
 
-#              12. Ref & populate & thought process of writing API's
+#              13. Ref & populate & thought process of writing API's
 
 ## write a code with proper validation POST //request/review/:accepted or rejected/:requestId
 connectionRouter.post('/request/review/:status/:requestId',verifyToken,

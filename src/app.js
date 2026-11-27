@@ -4,6 +4,8 @@ const app=express();
 const dbConnect=require('./config/database')
 const cors=require('cors')
 
+require("dotenv").config({ override: true });
+
 const cookie=require('cookie-parser')
 
 app.use(express.json()) // json middleware
@@ -28,8 +30,8 @@ app.use('/',userRouter)
 
 dbConnect().then(()=>{
     console.log("database connected success");
-    app.listen(1234,()=>{
-    console.log(`server start at:- localhost:1234`)
+    app.listen(process.env.PORT,()=>{
+    console.log(`server start at:- localhost:${process.env.PORT}`)
 })
 }).catch((error)=>{
   console.error(error.message)
